@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "sat-tile-stack"
+abstract: >-
+  sat-tile-stack builds deep-learning-ready satellite image time series
+  from a STAC catalog and writes them as per-area CF-1.8 NetCDF files.
+  It supports STAC-based scene discovery, per-target geographic windowing,
+  reprojection, resampling to a common grid, user-configurable temporal
+  aggregation, per-pixel cloud masking, optional polygon rasterization and
+  co-registration of auxiliary layers, and serialization to CF-1.8-compliant
+  NetCDF. It also includes a browser-based soft-probability labeling GUI.
+  It was developed for the central-west Greenland supraglacial lake drainage
+  benchmark dataset (https://doi.org/10.25740/sf350xp4038).
+authors:
+  - family-names: Rines
+    given-names: Joshua H.
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Abrahams
+    given-names: Ellianna
+    affiliation: "Department of Geophysics, Stanford University, Stanford, CA 94305, USA; SDSS Center for Computation, Stanford University, Stanford, CA 94305, USA"
+  - family-names: Shahin
+    given-names: Michael G.
+    affiliation: "Department of Earth and Environmental Sciences, University of Pennsylvania, Philadelphia, PA 19104, USA; Center for Remote Sensing and Integrated Systems, University of Kansas, Lawrence, KS 66045, USA"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/jharlanr/sat-tile-stack"
+keywords:
+  - Sentinel-2
+  - STAC
+  - satellite image time series
+  - NetCDF
+  - deep learning
+  - supraglacial lakes
+  - Greenland
